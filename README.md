@@ -19,6 +19,7 @@ A collection of code, experiments, and Jupyter notebooks documenting my journey 
 - **[cnn_padding_demo_.ipynb](cnn_padding_demo_.ipynb)** — Demonstration of padding mechanics in convolutional layers.
 - **[LENET_architecture.ipynb](LENET_architecture.ipynb)** — Implementation of the classic LeNet architecture using PyTorch.
 - **[cats_Vs_dogs_classification.ipynb](cats_Vs_dogs_classification.ipynb)** — *Latest Addition!* Dog vs. Cat image classification using a 2D CNN.
+- - **`simplecnn_cifar10_(1).ipynb`** — Custom 3-block PyTorch CNN trained on CIFAR-10 (auto-downloaded via `torchvision`) with data augmentation, BatchNorm, and Dropout, reaching **80.19% validation accuracy** in 10 epochs.
 
 ---
 
